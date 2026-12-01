@@ -30,6 +30,7 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 
@@ -53,7 +54,7 @@
 
 ## Projets
 
-### 🌐 Web
+### Web
 
 | Projet                                                         | Stack                               |
 | :------------------------------------------------------------- | :---------------------------------- |
@@ -63,15 +64,22 @@
 | [**JojohExpress**](https://github.com/Johanes-mg/JojohExpress) | `HTML5` `CSS3` `JavaScript` `PHP`   |
 | [**Schoolar**](https://github.com/Johanes-mg/Schoolar)         | `React` `PHP` `Vue.js`              |
 | [**TradeVelvet**](https://github.com/Johanes-mg/TradeVelvet)   | `React` `Node.js` `Express` `MySQL` |
+| [**Eden**](https://johanes-mg.github.io/Eden)                  | `HTML5` `TailwindCSS` `JavaScript`  |
 
-### 💻 Desktop
+### Desktop
 
-| Projet                                                   | Plateforme | Stack                        |
-| :------------------------------------------------------- | :--------: | :--------------------------- |
-| [**CopyBoost**](https://github.com/Johanes-mg/CopyBoost) |  Windows   | `C#` `.NET 8` `Robocopy`     |
-| [**Olympia**](https://github.com/Johanes-mg/Olympia)     |  Windows   | `C#` `.NET 8` `WPF` `NAudio` |
+| Projet                                                           | Plateforme | Stack                        |
+| :--------------------------------------------------------------- | :--------: | :--------------------------- |
+| [**CopyBoost**](https://github.com/Johanes-mg/CopyBoost)         |  Windows   | `C#` `.NET 8` `Robocopy`     |
+| [**Olympia**](https://github.com/Johanes-mg/Olympia)             |  Windows   | `C#` `.NET 8` `WPF` `NAudio` |
+| [**Pointage_sharp**](https://github.com/Johanes-mg/Pointage_sharp) |  Windows   | `C#` `SQLite`                |
+| [**Pointage_rust**](https://github.com/Johanes-mg/Pointage_rust) |  Windows   | `Rust` `SQLite`              |
+| [**Lechapes**](https://github.com/Johanes-mg/Lechapes)           |  Windows   | `Rust`                       |
+| [**Joinus**](https://github.com/Johanes-mg/Joinus)               |  Windows   | `Rust`                       |
+| [**JHotel Desktop**](https://github.com/Johanes-mg/JHotelDesktop)|  Windows   | `Rust`                       |
+| [**OmniPrint**](https://github.com/Johanes-mg/OmniPrint)         |  Windows   | `Rust` `SQLite`              |
 
-### 📱 Mobile
+### Mobile
 
 | Projet                                                       | Plateforme | Stack    |
 | :----------------------------------------------------------- | :--------: | :------- |
@@ -79,50 +87,8 @@
 | [**JNotes**](https://github.com/Johanes-mg/JNotes)           |  Android   | `Kotlin` |
 | [**JHotel**](https://github.com/Johanes-mg/JHotel)           |  Android   | `Kotlin` |
 | [**MangaChrono**](https://github.com/Johanes-mg/MangaChrono) |  Android   | `Kotlin` |
-
----
-
-## Aperçu du portfolio
-
-<div align="center">
-
-### Accueil — Mode clair
-
-<img src="https://johanes-mg.github.io/captures/accueillight.png" width="70%" />
-
-### Accueil — Mode sombre
-
-<img src="https://johanes-mg.github.io/captures/accueildark.png" width="70%" />
-
-### Parcours
-
-<img src="https://johanes-mg.github.io/captures/parcours.png" width="70%" />
-
-### Projets 1
-
-<img src="https://johanes-mg.github.io/captures/projets1.png" width="70%" />
-
-### Projets 2
-
-<img src="https://johanes-mg.github.io/captures/projets2.png" width="70%" />
-
-### Compétences 1
-
-<img src="https://johanes-mg.github.io/captures/skills1.png" width="70%" />
-
-### Compétences 2
-
-<img src="https://johanes-mg.github.io/captures/skills2.png" width="70%" />
-
-### Compétences 3
-
-<img src="https://johanes-mg.github.io/captures/skills3.png" width="70%" />
-
-### Contact
-
-<img src="https://johanes-mg.github.io/captures/contact.png" width="70%" />
-
-</div>
+| [**Sumi**](https://github.com/Johanes-mg/Sumi)               |  Android   | `Kotlin` |
+| [**Tsiamba**](https://github.com/Johanes-mg/Tsiamba)         |  Android   | `Kotlin` |
 
 ---
 
@@ -134,7 +100,7 @@
   <img src="https://img.shields.io/badge/WhatsApp-+261_33_54_297_82-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
 </a>
 <a href="tel:+261387587959">
-  <img src="https://img.shields.io/badge/Téléphone-+261_38_75_879_59-0078D4?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Téléphone" />
+  <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9phone-+261_38_75_879_59-0078D4?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Téléphone" />
 </a>
 <a href="mailto:falitianajohanes@gmail.com">
   <img src="https://img.shields.io/badge/Email-falitianajohanes@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -170,7 +136,7 @@
 
 ---
 
-> 🎨 Colorons le monde au-delà des lignes.
+> Colorons le monde au-delà des lignes.
 
 <h3>Johanès Falitiana</h3>
 

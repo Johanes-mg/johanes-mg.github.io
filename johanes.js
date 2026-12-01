@@ -1,18 +1,11 @@
 "use strict";
 
-const basculerClasse = (el) => el.classList.toggle("actif");
-
-const barreLaterale = document.querySelector("[data-barre]");
-const boutonInfo = document.querySelector("[data-btn-info]");
-if (boutonInfo) {
-  boutonInfo.addEventListener("click", () => basculerClasse(barreLaterale));
-}
-
 const PROJETS_DATA = [
   {
     id: "ramp",
     nom: "RAMP",
     categorie: "WEB",
+    openSource: true,
     description: {
       fr: "Outil web pour générer des numéros au hasard au format Malagasy, copier des caractères UTF-8 et sélecteur de couleur.",
       en: "Web tool to generate random numbers in Malagasy format, copy UTF-8 characters and a color picker.",
@@ -27,6 +20,7 @@ const PROJETS_DATA = [
     id: "jojohexpress",
     nom: "JojohExpress",
     categorie: "WEB",
+    openSource: true,
     description: {
       fr: "Site web de réservation et de gestion de colis, d'ajouter, modifier ou effacer des conducteurs et les véhicules de transport.",
       en: "Website for booking and managing parcels, adding, editing or deleting drivers and transport vehicles.",
@@ -41,6 +35,7 @@ const PROJETS_DATA = [
     id: "schoolar",
     nom: "Schoolar",
     categorie: "WEB",
+    openSource: true,
     description: {
       fr: "Plateforme web qui permet de faire la gestion des enseignants d'un établissement scolaire avec graphiques interactifs.",
       en: "Web platform to manage teachers of a school with interactive charts.",
@@ -55,6 +50,7 @@ const PROJETS_DATA = [
     id: "copyboost",
     nom: "CopyBoost",
     categorie: "DESKTOP",
+    openSource: true,
     description: {
       fr: "Utilitaire de copie rapide des fichiers basé sur le programme Robocopy.",
       en: "Fast file copy utility based on the Robocopy program.",
@@ -69,6 +65,7 @@ const PROJETS_DATA = [
     id: "jbacc",
     nom: "JBacc",
     categorie: "MOBILE",
+    openSource: true,
     description: {
       fr: "Application mobile d'aide à la préparation du baccalauréat avec sujets et exercices intégrés.",
       en: "Mobile app to help prepare for the baccalaureate with integrated past papers and exercises.",
@@ -84,6 +81,7 @@ const PROJETS_DATA = [
     id: "jnotes",
     nom: "JNotes",
     categorie: "MOBILE",
+    openSource: true,
     description: {
       fr: "Application de calcul de notes avec leurs catégories.",
       en: "Grade calculation app with categories.",
@@ -99,6 +97,7 @@ const PROJETS_DATA = [
     id: "marv",
     nom: "Marv",
     categorie: "WEB",
+    openSource: true,
     description: {
       fr: "Site vitrine pour un jeune producteur musical. Présentation de l'artiste, de ses services et de son univers musical.",
       en: "Showcase website for a young music producer. Presentation of the artist, his services and his musical universe.",
@@ -113,6 +112,7 @@ const PROJETS_DATA = [
     id: "julieanna",
     nom: "Julieanna",
     categorie: "WEB",
+    openSource: true,
     description: {
       fr: "Site vitrine présentant le parcours, les formations et les compétences d'une consultante en administration des affaires.",
       en: "Showcase website presenting the career, training and skills of a business administration consultant.",
@@ -127,6 +127,7 @@ const PROJETS_DATA = [
     id: "olympia",
     nom: "Olympia",
     categorie: "DESKTOP",
+    openSource: true,
     description: {
       fr: "Quiz immersif sur la mythologie grecque : 360 questions, 3 niveaux de difficulté et 4 chapitres à conquérir.",
       en: "Immersive quiz about Greek mythology: 360 questions, 3 difficulty levels and 4 chapters to conquer.",
@@ -141,6 +142,7 @@ const PROJETS_DATA = [
     id: "tradevelvet",
     nom: "TradeVelvet",
     categorie: "WEB",
+    openSource: true,
     description: {
       fr: "Le marketplace où chaque compte devient une boutique. Publie, vends, suis tes vendeurs préférés.",
       en: "The marketplace where every account becomes a shop. Post, sell, follow your favorite sellers.",
@@ -156,6 +158,7 @@ const PROJETS_DATA = [
     id: "mangachrono",
     nom: "Manga Chrono",
     categorie: "MOBILE",
+    openSource: true,
     description: {
       fr: "Quiz sur la culture manga et anime : 100 niveaux à débloquer, 100 questions, top chrono",
       en: "Quiz about manga and anime culture: 100 levels to unlock, 100 questions, against the clock",
@@ -170,6 +173,7 @@ const PROJETS_DATA = [
     id: "edt",
     nom: "EDT",
     categorie: "WEB",
+    openSource: true,
     description: {
       fr: "Éditeur visuel d'emploi du temps scolaire. Créez votre semaine, colorez chaque matière.",
       en: "Visual school timetable editor. Create your week, color each subject.",
@@ -185,11 +189,12 @@ const PROJETS_DATA = [
     id: "pointage_sharp",
     nom: "Pointage_sharp",
     categorie: "DESKTOP",
+    openSource: true,
     description: {
       fr: "Application Desktop pour gérer la présence de votre personnel, sans complication.",
       en: "Desktop app to manage your staff attendance, without complications.",
     },
-    technologies: "C#,SQLite",
+    technologies: "C#, SQLite",
     vignette: "iconpointagesharp",
     vignetteEn: "iconpointagesharp-en.jpg",
     vignetteFr: "iconpointagesharp-fr.png",
@@ -200,11 +205,12 @@ const PROJETS_DATA = [
     id: "pointage_rust",
     nom: "Pointage_rust",
     categorie: "DESKTOP",
+    openSource: true,
     description: {
       fr: "Application Desktop pour gérer la présence de votre personnel, sans complication refaite en pure Rust.",
       en: "Desktop app to manage your staff attendance, without complications, rewritten in pure Rust.",
     },
-    technologies: "Rust,SQLite",
+    technologies: "Rust, SQLite",
     vignette: "iconpointagerust",
     vignetteEn: "iconpointagerust-en.jpg",
     vignetteFr: "iconpointagerust-fr.png",
@@ -215,6 +221,7 @@ const PROJETS_DATA = [
     id: "lechapes",
     nom: "Lechapes",
     categorie: "DESKTOP",
+    openSource: true,
     description: {
       fr: "Éditeur de texte multi-onglets combinant explorateur de fichiers, gestion des encodages, recherche avec double thème et interface multilingue",
       en: "Multi-tab text editor combining a file explorer, encoding management, search with dual theme and multilingual interface",
@@ -230,6 +237,7 @@ const PROJETS_DATA = [
     id: "joinus",
     nom: "Joinus",
     categorie: "DESKTOP",
+    openSource: true,
     description: {
       fr: "Messagerie locale pour réseaux partagés permettant la découverte automatique des personnes connectées et l'échange de messages instantanés.",
       en: "Local messaging for shared networks with automatic discovery of connected people and instant message exchange.",
@@ -245,6 +253,7 @@ const PROJETS_DATA = [
     id: "eden",
     nom: "Eden",
     categorie: "WEB",
+    openSource: true,
     description: {
       fr: "Sélection exigeante de logiciels libres, gratuits ou payants, choisis pour leur sobriété et leur absence de suivi",
       en: "Curated selection of free, open-source or paid software, chosen for their lightness and lack of tracking",
@@ -260,6 +269,7 @@ const PROJETS_DATA = [
     id: "jhoteldesktop",
     nom: "JHotel Desktop",
     categorie: "DESKTOP",
+    openSource: true,
     description: {
       fr: "Application desktop de gestion hôtelière: chambres, clients, réservations et occupations dans une interface fluide et moderne.",
       en: "Rust desktop app for hotel management: rooms, guests, bookings and occupancy in a smooth, modern interface.",
@@ -275,6 +285,7 @@ const PROJETS_DATA = [
     id: "sumi",
     nom: "Sumi",
     categorie: "MOBILE",
+    openSource: true,
     description: {
       fr: "Gestion de calendriers personnels et synchronisation multi-appareils sur Android.",
       en: "Personal calendar management and multi-device sync for Android.",
@@ -290,11 +301,12 @@ const PROJETS_DATA = [
     id: "omniprint",
     nom: "OmniPrint",
     categorie: "DESKTOP",
+    openSource: true,
     description: {
       fr: "Serveur d'impression local pour Windows, depuis n'importe quel navigateur du réseau local.",
       en: "A local Windows print server, accessible from any browser on your LAN.",
     },
-    technologies: "Rust,SQLite",
+    technologies: "Rust, SQLite",
     vignette: "iconomniprint",
     vignetteExt: "jpg",
     prefixe: "omniprint",
@@ -304,6 +316,7 @@ const PROJETS_DATA = [
     id: "tsiamba",
     nom: "Tsiamba",
     categorie: "MOBILE",
+    openSource: true,
     description: {
       fr: "Application de Gestionnaire de Mot de passe sécurisé et chiffrés.",
       en: "Secure and Encrypted Password Manager App.",
@@ -316,8 +329,11 @@ const PROJETS_DATA = [
   },
 ];
 
+const PROJETS_BY_ID = new Map(PROJETS_DATA.map((p) => [p.id, p]));
+
 const TRADUCTIONS = {
   en: {
+    skip_to_content: "Skip to main content",
     role_developer: "Developer",
     role_allrounder: "All-rounder",
     show_contacts: "Show contacts",
@@ -340,7 +356,7 @@ const TRADUCTIONS = {
     services_title: "What I do",
     service_desktop_mobile_title: "Desktop & Mobile Development",
     service_desktop_mobile_text:
-      "Design of desktop applications with C++, C#, Python, Qt6 and Android mobile applications with Kotlin.",
+      "Design of desktop applications with C#, Python, Qt6 and Android mobile applications with Kotlin.",
     service_web_title: "Web Development",
     service_web_text:
       "Design of websites and web applications with HTML, CSS, JavaScript, PHP, React and databases.",
@@ -374,6 +390,9 @@ const TRADUCTIONS = {
     career_office_text:
       "Centre de Formation en Électronique et Informatique.",
     career_experience: "Experience",
+    career_internship: "IT Internship",
+    career_internship_text:
+      "Regional Directorate of Budget and Finance (Direction Régionale du Budget et des Finances Fitovinany).",
     career_personal: "Personal Projects",
     career_personal_text:
       "Development of web, mobile and desktop applications presented in the Projects section.",
@@ -387,12 +406,16 @@ const TRADUCTIONS = {
     skills_design: "Multimedia & Design",
     skills_languages: "Languages",
     skills_licenses: "Driving licenses",
+    license_a: "License A",
+    license_b: "License B",
     projects_title: "Projects",
     filter_all: "All",
     filter_web: "Web",
     filter_mobile: "Mobile",
     filter_desktop: "Desktop",
-    filter_select: "Select a category",
+    filter_open: "Open-Source",
+    filter_closed: "Closed-Source",
+    no_projects_found: "No projects match the selected filters.",
     contact_title: "Contact",
     contact_intro: "Choose your preferred contact method:",
     contact_button: "Contact",
@@ -401,6 +424,7 @@ const TRADUCTIONS = {
     view_project: "View project",
   },
   fr: {
+    skip_to_content: "Aller au contenu principal",
     role_developer: "Développeur",
     role_allrounder: "All-rounder",
     show_contacts: "Afficher les contacts",
@@ -423,7 +447,7 @@ const TRADUCTIONS = {
     services_title: "Ce que je fais",
     service_desktop_mobile_title: "Développement Desktop & Mobile",
     service_desktop_mobile_text:
-      "Conception d'applications desktop avec C++, C#, Python, Qt6 et d'applications mobiles Android avec Kotlin.",
+      "Conception d'applications desktop avec C#, Python, Qt6 et d'applications mobiles Android avec Kotlin.",
     service_web_title: "Développement Web",
     service_web_text:
       "Conception de sites web et applications web avec HTML, CSS, JavaScript, PHP, React et bases de données.",
@@ -457,6 +481,9 @@ const TRADUCTIONS = {
     career_office_text:
       "Centre de Formation en Électronique et Informatique.",
     career_experience: "Expérience",
+    career_internship: "Stage en Informatique",
+    career_internship_text:
+      "Direction Régionale du Budget et des Finances Fitovinany.",
     career_personal: "Projets Personnels",
     career_personal_text:
       "Développement d'applications web, mobiles et desktop présentées dans la section Projets.",
@@ -470,12 +497,16 @@ const TRADUCTIONS = {
     skills_design: "Multimédia & Design",
     skills_languages: "Langues",
     skills_licenses: "Permis de conduire",
+    license_a: "Permis A",
+    license_b: "Permis B",
     projects_title: "Projets",
     filter_all: "Tous",
     filter_web: "Web",
     filter_mobile: "Mobile",
     filter_desktop: "Desktop",
-    filter_select: "Sélectionner une catégorie",
+    filter_open: "Open-Source",
+    filter_closed: "Closed-Source",
+    no_projects_found: "Aucun projet ne correspond aux filtres sélectionnés.",
     contact_title: "Contact",
     contact_intro: "Choisissez votre méthode de contact préférée :",
     contact_button: "Contacter",
@@ -485,369 +516,7 @@ const TRADUCTIONS = {
   },
 };
 
-let langueActuelle = "en";
-
-const IMAGES_MAP = new Map();
-
-const listeProjets = document.getElementById("liste-projets");
-let projetsGeneres = false;
-
-function nomFichierSansExt(nom) {
-  return nom.replace(/\.[^.]+$/, "");
-}
-
-function construireMapImages() {
-  return fetch("./images/projet/index.json")
-    .then((r) => (r.ok ? r.json() : []))
-    .then((liste) => {
-      IMAGES_MAP.clear();
-      liste.forEach((nom) => {
-        IMAGES_MAP.set(nomFichierSansExt(nom), nom);
-      });
-    })
-    .catch(() => {
-      IMAGES_MAP.clear();
-    });
-}
-
-function urlImage(base) {
-  const fichier = IMAGES_MAP.get(base);
-  if (fichier) return `./images/projet/${fichier}`;
-  return `./images/projet/${base}.jpg`;
-}
-
-function urlVignetteProjet(projet) {
-  if (projet.vignetteEn || projet.vignetteFr) {
-    if (langueActuelle === "en" && projet.vignetteEn) {
-      return `./images/projet/${projet.vignetteEn}`;
-    }
-    if (langueActuelle === "fr" && projet.vignetteFr) {
-      return `./images/projet/${projet.vignetteFr}`;
-    }
-    if (projet.vignetteEn) return `./images/projet/${projet.vignetteEn}`;
-    if (projet.vignetteFr) return `./images/projet/${projet.vignetteFr}`;
-  }
-
-  if (projet.vignetteExt) {
-    return `./images/projet/${projet.vignette}.${projet.vignetteExt}`;
-  }
-
-  const varianteLangue = IMAGES_MAP.get(`${projet.vignette}-${langueActuelle}`);
-  if (varianteLangue) return `./images/projet/${varianteLangue}`;
-
-  const autreLangue = langueActuelle === "fr" ? "en" : "fr";
-  const varianteAutre = IMAGES_MAP.get(`${projet.vignette}-${autreLangue}`);
-  if (varianteAutre) return `./images/projet/${varianteAutre}`;
-
-  const fallback = IMAGES_MAP.get(projet.vignette);
-  if (fallback) return `./images/projet/${fallback}`;
-
-  return `./images/projet/${projet.vignette}.jpg`;
-}
-
-function descriptionProjet(projet) {
-  if (typeof projet.description === "string") return projet.description;
-  return projet.description[langueActuelle] || projet.description.en || "";
-}
-
-function genererProjetHTML(projet) {
-  const t = TRADUCTIONS[langueActuelle] || TRADUCTIONS.en;
-  return `
-    <li class="item-projet actif" data-filtre-item data-categorie="${projet.categorie}" data-projet-id="${projet.id}">
-      <a href="#" onclick="ouvrirLightboxProjet('${projet.id}'); return false;" aria-label="${t.view_project} ${projet.nom}">
-        <figure class="image-projet">
-          <div class="icone-oeil">
-            <img src="./images/search.png" alt="" width="32" height="32" loading="lazy" decoding="async" />
-          </div>
-          <img src="${urlVignetteProjet(projet)}" alt="${projet.nom}" loading="lazy" decoding="async" width="640" height="360" />
-        </figure>
-        <h3 class="titre-projet">${projet.nom}</h3>
-        <p class="categorie-projet">${projet.categorie} - ${projet.technologies}</p>
-      </a>
-      <div class="description-projet">
-        <p>${descriptionProjet(projet)}</p>
-      </div>
-      <div class="info-projet">
-        <a href="${projet.lien}" target="_blank" rel="noopener noreferrer" class="lien-projet">${t.link_label}</a>
-      </div>
-    </li>
-  `;
-}
-
-function genererProjetsSiBesoin() {
-  if (projetsGeneres || !listeProjets) return;
-  projetsGeneres = true;
-  construireMapImages().then(() => {
-    listeProjets.innerHTML = PROJETS_DATA.map(genererProjetHTML).join("");
-  });
-}
-
-let lightboxImages = [];
-let lightboxIndex = 0;
-let isLightboxProjet = false;
-
-const lightboxOverlay = document.querySelector(".lightbox-overlay");
-const lightboxImage = document.getElementById("lightbox-image");
-const lightboxTitre = document.getElementById("lightbox-titre");
-const lightboxCounter = document.getElementById("lightbox-counter");
-const navButtons = document.querySelectorAll(".btn-nav-lightbox");
-
-async function ouvrirLightboxProjet(projectId) {
-  const projet = PROJETS_DATA.find((p) => p.id === projectId);
-  if (!projet) return;
-
-  await construireMapImages();
-
-  isLightboxProjet = true;
-  const images = [];
-
-  for (let i = 1; i <= 50; i++) {
-    const fichierLangue = IMAGES_MAP.get(
-      `${projet.prefixe}-${langueActuelle}_${i}`,
-    );
-    if (fichierLangue) {
-      images.push(`./images/projet/${fichierLangue}`);
-      continue;
-    }
-    const fichier = IMAGES_MAP.get(`${projet.prefixe}_${i}`);
-    if (!fichier) break;
-    images.push(`./images/projet/${fichier}`);
-  }
-
-  lightboxImages = images;
-  lightboxIndex = 0;
-
-  navButtons.forEach(
-    (btn) => (btn.style.display = images.length > 1 ? "flex" : "none"),
-  );
-
-  if (images.length === 0) {
-    lightboxImage.src = urlVignetteProjet(projet);
-    lightboxTitre.textContent = projet.nom;
-    lightboxCounter.textContent = "1 / 1";
-  } else {
-    lightboxImage.src = images[0];
-    lightboxTitre.textContent = projet.nom;
-    lightboxCounter.textContent = `1 / ${images.length}`;
-  }
-
-  lightboxOverlay.classList.add("actif");
-  document.body.style.overflow = "hidden";
-}
-
-function fermerLightbox() {
-  lightboxOverlay.classList.remove("actif");
-  document.body.style.overflow = "";
-  lightboxImages = [];
-  lightboxIndex = 0;
-  isLightboxProjet = false;
-  navButtons.forEach((btn) => (btn.style.display = "flex"));
-}
-
-function navLightbox(direction) {
-  if (lightboxImages.length === 0) return;
-
-  lightboxIndex += direction;
-  if (lightboxIndex < 0) lightboxIndex = lightboxImages.length - 1;
-  if (lightboxIndex >= lightboxImages.length) lightboxIndex = 0;
-
-  const imgPath = lightboxImages[lightboxIndex];
-  const testImg = new Image();
-  testImg.onload = () => {
-    lightboxImage.src = imgPath;
-    lightboxCounter.textContent = `${lightboxIndex + 1} / ${lightboxImages.length}`;
-  };
-  testImg.onerror = () => navLightbox(direction > 0 ? 1 : -1);
-  testImg.src = imgPath;
-}
-
-const avatar = document.querySelector(".cadre-avatar img");
-
-if (avatar && lightboxOverlay) {
-  avatar.addEventListener("click", (e) => {
-    e.stopPropagation();
-
-    isLightboxProjet = false;
-    lightboxImage.src = avatar.src;
-    const t = TRADUCTIONS[langueActuelle] || TRADUCTIONS.en;
-    lightboxTitre.textContent = t.profile_picture;
-    lightboxCounter.textContent = "1 / 1";
-
-    navButtons.forEach((btn) => (btn.style.display = "none"));
-
-    lightboxOverlay.classList.add("actif");
-    document.body.style.overflow = "hidden";
-  });
-}
-
-document
-  .querySelector(".btn-fermer-lightbox")
-  ?.addEventListener("click", fermerLightbox);
-
-lightboxOverlay?.addEventListener("click", (e) => {
-  if (e.target === lightboxOverlay) fermerLightbox();
-});
-
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") return fermerLightbox();
-  if (!lightboxOverlay.classList.contains("actif")) return;
-  if (e.key === "ArrowLeft") navLightbox(-1);
-  if (e.key === "ArrowRight") navLightbox(1);
-});
-
-let touchStartX = 0,
-  touchStartY = 0,
-  touchEndX = 0,
-  touchEndY = 0,
-  isSwiping = false;
-
-lightboxOverlay?.addEventListener(
-  "touchstart",
-  (e) => {
-    const touch = e.touches[0];
-    touchStartX = touch.clientX;
-    touchStartY = touch.clientY;
-    isSwiping = false;
-  },
-  { passive: true },
-);
-
-lightboxOverlay?.addEventListener(
-  "touchmove",
-  (e) => {
-    if (e.touches.length === 0) return;
-    const touch = e.touches[0];
-    touchEndX = touch.clientX;
-    touchEndY = touch.clientY;
-    const diffX = touchStartX - touchEndX;
-    const diffY = touchStartY - touchEndY;
-    if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 30) {
-      isSwiping = true;
-      e.preventDefault();
-    }
-  },
-  { passive: false },
-);
-
-lightboxOverlay?.addEventListener(
-  "touchend",
-  () => {
-    if (!isSwiping) return;
-    const diffX = touchStartX - touchEndX;
-    if (Math.abs(diffX) > 50) {
-      navLightbox(diffX > 0 ? 1 : -1);
-    }
-    touchStartX = touchEndX = touchStartY = touchEndY = 0;
-    isSwiping = false;
-  },
-  { passive: true },
-);
-
-let mouseStartX = 0,
-  mouseStartY = 0,
-  isDragging = false;
-
-lightboxOverlay?.addEventListener("mousedown", (e) => {
-  if (e.target.closest("button")) return;
-  mouseStartX = e.clientX;
-  mouseStartY = e.clientY;
-  isDragging = false;
-});
-
-lightboxOverlay?.addEventListener("mousemove", (e) => {
-  if (mouseStartX === 0 && mouseStartY === 0) return;
-  const diffX = mouseStartX - e.clientX;
-  const diffY = mouseStartY - e.clientY;
-  if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 30) {
-    isDragging = true;
-  }
-});
-
-lightboxOverlay?.addEventListener("mouseup", (e) => {
-  if (mouseStartX === 0 && mouseStartY === 0) return;
-  if (!isDragging) {
-    if (e.target === lightboxOverlay) fermerLightbox();
-    mouseStartX = mouseStartY = 0;
-    isDragging = false;
-    return;
-  }
-  const diffX = mouseStartX - e.clientX;
-  if (Math.abs(diffX) > 50) {
-    navLightbox(diffX > 0 ? 1 : -1);
-  }
-  mouseStartX = mouseStartY = 0;
-  isDragging = false;
-});
-
-lightboxOverlay?.addEventListener("mouseleave", () => {
-  mouseStartX = mouseStartY = 0;
-  isDragging = false;
-});
-
-const selectFiltre = document.querySelector("[data-select]");
-const itemsSelect = document.querySelectorAll("[data-select-item]");
-const valeurSelect = document.querySelector("[data-select-valeur]");
-const boutonsFiltre = document.querySelectorAll("[data-btn-filtre]");
-
-selectFiltre?.addEventListener("click", function () {
-  basculerClasse(this);
-  const expanded =
-    this.getAttribute("aria-expanded") === "true" ? "false" : "true";
-  this.setAttribute("aria-expanded", expanded);
-});
-
-const filtrerProjets = (categorie) => {
-  const itemsProjets = document.querySelectorAll("[data-filtre-item]");
-  itemsProjets.forEach((projet) => {
-    const cat = projet.dataset.categorie;
-    projet.classList.toggle("actif", categorie === "tous" || categorie === cat);
-  });
-};
-
-itemsSelect.forEach((item) => {
-  item.addEventListener("click", function () {
-    genererProjetsSiBesoin();
-    const categorie = this.dataset.categorie || this.textContent.toLowerCase();
-    valeurSelect.textContent = this.textContent;
-    basculerClasse(selectFiltre);
-    selectFiltre?.setAttribute("aria-expanded", "false");
-    filtrerProjets(categorie);
-
-    boutonsFiltre.forEach((btn) => {
-      btn.classList.remove("actif");
-      btn.setAttribute("aria-selected", "false");
-      const btnCat = btn.dataset.categorie || btn.textContent.toLowerCase();
-      if (btnCat === categorie) {
-        btn.classList.add("actif");
-        btn.setAttribute("aria-selected", "true");
-      }
-    });
-  });
-});
-
-let dernierBoutonClique = boutonsFiltre[0];
-boutonsFiltre.forEach((btn) => {
-  btn.addEventListener("click", function () {
-    genererProjetsSiBesoin();
-    const categorie = this.dataset.categorie || this.textContent.toLowerCase();
-    valeurSelect.textContent = this.textContent;
-    filtrerProjets(categorie);
-    dernierBoutonClique.classList.remove("actif");
-    dernierBoutonClique.removeAttribute("aria-selected");
-    this.classList.add("actif");
-    this.setAttribute("aria-selected", "true");
-    dernierBoutonClique = this;
-  });
-});
-
-const switchOptions = document.querySelectorAll("[data-switch]");
-const switchCurseur = document.querySelector("[data-switch-curseur]");
-const btnContact = document.querySelector("[data-btn-contact]");
-const badgeIcon = document.getElementById("badge-icon");
-const badgeMethode = document.getElementById("badge-methode");
-const badgeValeur = document.getElementById("badge-valeur");
-
-const INFOS = {
+const INFOS_CONTACT = {
   whatsapp: {
     icone: "./images/whatsapp.png",
     methode: "WhatsApp",
@@ -868,85 +537,399 @@ const INFOS = {
   },
 };
 
-let methodeActuelle = "whatsapp";
+const DOM = {
+  barreLaterale: document.querySelector("[data-barre]"),
+  boutonInfo: document.querySelector("[data-btn-info]"),
+  avatar: document.querySelector(".cadre-avatar img"),
+  themeToggle: document.getElementById("theme"),
+  langueBtn: document.querySelector("[data-langue-btn]"),
+  langueSelect: document.querySelector("[data-langue-select]"),
+  langueDrapeau: document.querySelector("[data-langue-drapeau]"),
+  langueNom: document.querySelector("[data-langue-nom]"),
+  navListe: document.querySelector("[data-nav-liste]"),
+  liensNavigation: document.querySelectorAll("[data-page-nav]"),
+  pages: document.querySelectorAll("[data-page]"),
+  i18nElements: document.querySelectorAll("[data-i18n]"),
+  projetsSection: document.querySelector("[data-projets-section]"),
+  listeProjets: document.getElementById("liste-projets"),
+  messageAucunProjet: document.getElementById("message-aucun-projet"),
+  indicateurFiltreActif: document.getElementById("indicateur-filtre-actif"),
+  selectFiltre: document.querySelector("[data-select]"),
+  valeurSelect: document.querySelector("[data-select-valeur]"),
+  boutonsFiltre: document.querySelectorAll("[data-btn-filtre]"),
+  boutonsSousFiltre: document.querySelectorAll("[data-btn-sous-filtre]"),
+  switchContainer: document.querySelector("[data-switch-container]"),
+  switchOptions: document.querySelectorAll("[data-switch]"),
+  switchCurseur: document.querySelector("[data-switch-curseur]"),
+  btnContact: document.querySelector("[data-btn-contact]"),
+  contactSection: document.querySelector(".contact-section"),
+  badgeIcon: document.getElementById("badge-icon"),
+  badgeMethode: document.getElementById("badge-methode"),
+  badgeValeur: document.getElementById("badge-valeur"),
+  lightboxOverlay: document.getElementById("lightbox-overlay"),
+  lightboxImage: document.getElementById("lightbox-image"),
+  lightboxTitre: document.getElementById("lightbox-titre"),
+  lightboxCounter: document.getElementById("lightbox-counter"),
+  lightboxPrev: document.querySelector("[data-lightbox-prev]"),
+  lightboxNext: document.querySelector("[data-lightbox-next]"),
+};
+
+let langueActuelle = "en";
+let categorieActive = "tous";
+let licenceActive = null;
+let projetsGeneres = false;
+let indexCharge = null;
+let cartesProjets = [];
+let lightboxImages = [];
+let lightboxIndex = 0;
+
+const IMAGES_MAP = new Map();
+
+function chargerIndexImages() {
+  if (indexCharge) return indexCharge;
+  indexCharge = fetch("./images/projet/index.json")
+    .then((r) => (r.ok ? r.json() : []))
+    .then((liste) => {
+      IMAGES_MAP.clear();
+      for (let i = 0; i < liste.length; i++) {
+        const nom = liste[i];
+        const point = nom.lastIndexOf(".");
+        const base = point > 0 ? nom.slice(0, point) : nom;
+        IMAGES_MAP.set(base, nom);
+      }
+    })
+    .catch(() => {
+      IMAGES_MAP.clear();
+    });
+  return indexCharge;
+}
+
+function urlVignetteProjet(projet) {
+  if (projet.vignetteEn || projet.vignetteFr) {
+    if (langueActuelle === "en" && projet.vignetteEn) {
+      return "./images/projet/" + projet.vignetteEn;
+    }
+    if (langueActuelle === "fr" && projet.vignetteFr) {
+      return "./images/projet/" + projet.vignetteFr;
+    }
+    if (projet.vignetteEn) return "./images/projet/" + projet.vignetteEn;
+    if (projet.vignetteFr) return "./images/projet/" + projet.vignetteFr;
+  }
+
+  if (projet.vignetteExt) {
+    return "./images/projet/" + projet.vignette + "." + projet.vignetteExt;
+  }
+
+  const varianteLangue = IMAGES_MAP.get(projet.vignette + "-" + langueActuelle);
+  if (varianteLangue) return "./images/projet/" + varianteLangue;
+
+  const autreLangue = langueActuelle === "fr" ? "en" : "fr";
+  const varianteAutre = IMAGES_MAP.get(projet.vignette + "-" + autreLangue);
+  if (varianteAutre) return "./images/projet/" + varianteAutre;
+
+  const fallback = IMAGES_MAP.get(projet.vignette);
+  if (fallback) return "./images/projet/" + fallback;
+
+  return "./images/projet/" + projet.vignette + ".jpg";
+}
+
+function descriptionProjet(projet) {
+  if (typeof projet.description === "string") return projet.description;
+  return projet.description[langueActuelle] || projet.description.en || "";
+}
+
+function construireCartesProjets() {
+  if (!DOM.listeProjets) return;
+  const t = TRADUCTIONS[langueActuelle] || TRADUCTIONS.en;
+  const html = new Array(PROJETS_DATA.length);
+
+  for (let i = 0; i < PROJETS_DATA.length; i++) {
+    const projet = PROJETS_DATA[i];
+    const estOpen = projet.openSource === true;
+    const pointClasse = estOpen ? "point-open" : "point-closed";
+    const licenceClasse = estOpen ? "badge-licence-open" : "badge-licence-closed";
+    const licenceTexte = estOpen ? t.filter_open : t.filter_closed;
+
+    html[i] =
+      '<li class="item-projet actif" data-categorie="' +
+      projet.categorie +
+      '" data-opensource="' +
+      estOpen +
+      '" data-projet-id="' +
+      projet.id +
+      '">' +
+      '<a href="#projet-' +
+      projet.id +
+      '" data-lightbox-projet="' +
+      projet.id +
+      '" aria-label="' +
+      t.view_project +
+      " " +
+      projet.nom +
+      '">' +
+      '<figure class="image-projet">' +
+      '<div class="icone-oeil">' +
+      '<img src="./images/search.png" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" />' +
+      "</div>" +
+      '<img src="' +
+      urlVignetteProjet(projet) +
+      '" alt="' +
+      projet.nom +
+      '" loading="lazy" decoding="async" width="640" height="360" />' +
+      "</figure>" +
+      '<div class="entete-titre-projet">' +
+      '<h3 class="titre-projet">' +
+      '<span class="point-statut ' +
+      pointClasse +
+      '" title="' +
+      licenceTexte +
+      '"></span>' +
+      "<span>" +
+      projet.nom +
+      "</span>" +
+      "</h3>" +
+      '<span class="badge-licence ' +
+      licenceClasse +
+      '">' +
+      licenceTexte +
+      "</span>" +
+      "</div>" +
+      '<p class="categorie-projet">' +
+      projet.categorie +
+      " - " +
+      projet.technologies +
+      "</p>" +
+      "</a>" +
+      '<div class="description-projet"><p>' +
+      descriptionProjet(projet) +
+      "</p></div>" +
+      '<div class="info-projet">' +
+      '<a href="' +
+      projet.lien +
+      '" target="_blank" rel="noopener noreferrer" class="lien-projet">' +
+      t.link_label +
+      "</a>" +
+      "</div>" +
+      "</li>";
+  }
+
+  DOM.listeProjets.innerHTML = html.join("");
+  cartesProjets = Array.from(DOM.listeProjets.children);
+}
+
+function genererProjetsSiBesoin() {
+  if (projetsGeneres || !DOM.listeProjets) return;
+  projetsGeneres = true;
+  chargerIndexImages().then(() => {
+    construireCartesProjets();
+    appliquerFiltresCombines();
+  });
+}
+
+function libelleCategorieActive() {
+  const t = TRADUCTIONS[langueActuelle] || TRADUCTIONS.en;
+  if (categorieActive === "WEB") return t.filter_web;
+  if (categorieActive === "MOBILE") return t.filter_mobile;
+  if (categorieActive === "DESKTOP") return t.filter_desktop;
+  return t.filter_all;
+}
+
+function libelleLicenceActive() {
+  const t = TRADUCTIONS[langueActuelle] || TRADUCTIONS.en;
+  if (licenceActive === "OPEN_SOURCE") return t.filter_open;
+  if (licenceActive === "CLOSED_SOURCE") return t.filter_closed;
+  return "";
+}
+
+function mettreAJourIndicateurFiltre() {
+  const catLabel = libelleCategorieActive();
+  const licLabel = libelleLicenceActive();
+  const texteFinal = licLabel ? catLabel + " - " + licLabel : catLabel;
+  if (DOM.indicateurFiltreActif) {
+    DOM.indicateurFiltreActif.textContent = texteFinal;
+  }
+  if (DOM.valeurSelect) {
+    DOM.valeurSelect.textContent = texteFinal;
+  }
+}
+
+function appliquerFiltresCombines() {
+  let visibles = 0;
+  for (let i = 0; i < cartesProjets.length; i++) {
+    const carte = cartesProjets[i];
+    const cat = carte.dataset.categorie;
+    const isOpen = carte.dataset.opensource === "true";
+    const matchCategorie =
+      categorieActive === "tous" || categorieActive === cat;
+    const matchLicence =
+      licenceActive === null ||
+      (licenceActive === "OPEN_SOURCE" && isOpen) ||
+      (licenceActive === "CLOSED_SOURCE" && !isOpen);
+    const actif = matchCategorie && matchLicence;
+    carte.classList.toggle("actif", actif);
+    if (actif) visibles++;
+  }
+  if (DOM.messageAucunProjet) {
+    DOM.messageAucunProjet.hidden = !(projetsGeneres && visibles === 0);
+  }
+  mettreAJourIndicateurFiltre();
+}
+
+function selectionnerCategorie(categorie) {
+  categorieActive = categorie;
+  for (let i = 0; i < DOM.boutonsFiltre.length; i++) {
+    const btn = DOM.boutonsFiltre[i];
+    const actif = (btn.dataset.categorie || "tous") === categorie;
+    btn.classList.toggle("actif", actif);
+    btn.setAttribute("aria-selected", actif ? "true" : "false");
+  }
+  appliquerFiltresCombines();
+}
+
+function basculerSousFiltre(licence) {
+  licenceActive = licenceActive === licence ? null : licence;
+  for (let i = 0; i < DOM.boutonsSousFiltre.length; i++) {
+    const btn = DOM.boutonsSousFiltre[i];
+    const actif = btn.dataset.licence === licenceActive;
+    btn.classList.toggle("actif", actif);
+    btn.setAttribute("aria-pressed", actif ? "true" : "false");
+  }
+  appliquerFiltresCombines();
+}
+
+function afficherLightbox(images, titre) {
+  if (!DOM.lightboxOverlay || !DOM.lightboxImage) return;
+  lightboxImages = images;
+  lightboxIndex = 0;
+
+  const hasMultiple = images.length > 1;
+  if (DOM.lightboxPrev) DOM.lightboxPrev.style.display = hasMultiple ? "flex" : "none";
+  if (DOM.lightboxNext) DOM.lightboxNext.style.display = hasMultiple ? "flex" : "none";
+
+  DOM.lightboxImage.src = images[0];
+  DOM.lightboxImage.alt = titre;
+  if (DOM.lightboxTitre) DOM.lightboxTitre.textContent = titre;
+  if (DOM.lightboxCounter) DOM.lightboxCounter.textContent = "1 / " + images.length;
+
+  DOM.lightboxOverlay.hidden = false;
+  DOM.lightboxOverlay.classList.add("actif");
+  document.body.style.overflow = "hidden";
+}
+
+function ouvrirLightboxProjet(projectId) {
+  const projet = PROJETS_BY_ID.get(projectId);
+  if (!projet) return;
+
+  chargerIndexImages().then(() => {
+    const images = [];
+    for (let i = 1; i <= 50; i++) {
+      const fichierLangue = IMAGES_MAP.get(
+        projet.prefixe + "-" + langueActuelle + "_" + i,
+      );
+      if (fichierLangue) {
+        images.push("./images/projet/" + fichierLangue);
+        continue;
+      }
+      const fichier = IMAGES_MAP.get(projet.prefixe + "_" + i);
+      if (!fichier) break;
+      images.push("./images/projet/" + fichier);
+    }
+
+    if (images.length === 0) {
+      images.push(urlVignetteProjet(projet));
+    }
+
+    afficherLightbox(images, projet.nom);
+  });
+}
+
+function fermerLightbox() {
+  if (!DOM.lightboxOverlay) return;
+  DOM.lightboxOverlay.classList.remove("actif");
+  DOM.lightboxOverlay.hidden = true;
+  document.body.style.overflow = "";
+  if (DOM.lightboxImage) DOM.lightboxImage.src = "";
+  lightboxImages = [];
+  lightboxIndex = 0;
+}
+
+function navLightbox(direction) {
+  const total = lightboxImages.length;
+  if (total <= 1 || !DOM.lightboxImage) return;
+
+  lightboxIndex = (lightboxIndex + direction + total) % total;
+  DOM.lightboxImage.src = lightboxImages[lightboxIndex];
+  if (DOM.lightboxCounter) {
+    DOM.lightboxCounter.textContent = lightboxIndex + 1 + " / " + total;
+  }
+}
 
 function mettreAJourSwitch(methode) {
-  switchOptions.forEach((opt) => {
+  const info = INFOS_CONTACT[methode];
+  if (!info) return;
+
+  for (let i = 0; i < DOM.switchOptions.length; i++) {
+    const opt = DOM.switchOptions[i];
     opt.classList.toggle("actif", opt.dataset.switch === methode);
-  });
+  }
 
-  switchCurseur.classList.remove(
-    "position-gauche",
-    "position-centre",
-    "position-droite",
-  );
-  if (methode === "gmail") switchCurseur.classList.add("position-gauche");
-  else if (methode === "whatsapp")
-    switchCurseur.classList.add("position-centre");
-  else if (methode === "linkedin")
-    switchCurseur.classList.add("position-droite");
+  if (DOM.switchCurseur) {
+    DOM.switchCurseur.classList.remove(
+      "position-gauche",
+      "position-centre",
+      "position-droite",
+    );
+    if (methode === "gmail") DOM.switchCurseur.classList.add("position-gauche");
+    else if (methode === "whatsapp") DOM.switchCurseur.classList.add("position-centre");
+    else if (methode === "linkedin") DOM.switchCurseur.classList.add("position-droite");
+  }
 
-  methodeActuelle = methode;
-
-  btnContact?.classList.remove(
-    "methode-whatsapp",
-    "methode-gmail",
-    "methode-linkedin",
-  );
-  btnContact?.classList.add("methode-" + methode);
-
-  const contactSection = document.querySelector(".contact-section");
-  if (contactSection) {
-    contactSection.classList.remove(
+  if (DOM.btnContact) {
+    DOM.btnContact.classList.remove(
       "methode-whatsapp",
       "methode-gmail",
       "methode-linkedin",
     );
-    contactSection.classList.add("methode-" + methode);
+    DOM.btnContact.classList.add("methode-" + methode);
+    DOM.btnContact.href = info.url;
   }
 
-  const info = INFOS[methode];
-  if (badgeIcon) badgeIcon.src = info.icone;
-  if (badgeMethode) badgeMethode.textContent = info.methode;
-  if (badgeValeur) badgeValeur.textContent = info.valeur;
+  if (DOM.contactSection) {
+    DOM.contactSection.classList.remove(
+      "methode-whatsapp",
+      "methode-gmail",
+      "methode-linkedin",
+    );
+    DOM.contactSection.classList.add("methode-" + methode);
+  }
+
+  if (DOM.badgeIcon) DOM.badgeIcon.src = info.icone;
+  if (DOM.badgeMethode) DOM.badgeMethode.textContent = info.methode;
+  if (DOM.badgeValeur) DOM.badgeValeur.textContent = info.valeur;
 }
 
-switchOptions.forEach((option) => {
-  option.addEventListener("click", () =>
-    mettreAJourSwitch(option.dataset.switch),
-  );
-});
-
-mettreAJourSwitch("whatsapp");
-
-btnContact?.addEventListener("click", () => {
-  const info = INFOS[methodeActuelle];
-  if (info) window.open(info.url, "_blank");
-});
-
-const langueBtn = document.querySelector("[data-langue-btn]");
-const langueSelect = document.querySelector("[data-langue-select]");
-const langueDrapeau = document.querySelector("[data-langue-drapeau]");
-const langueNom = document.querySelector("[data-langue-nom]");
-const langueItems = document.querySelectorAll("[data-langue-item]");
-
 function appliquerLangue(langue) {
-  langueActuelle = langue;
   const trad = TRADUCTIONS[langue];
   if (!trad) return;
+  langueActuelle = langue;
 
-  document.querySelectorAll("[data-i18n]").forEach((el) => {
+  for (let i = 0; i < DOM.i18nElements.length; i++) {
+    const el = DOM.i18nElements[i];
     const cle = el.dataset.i18n;
     if (trad[cle] !== undefined) {
       el.textContent = trad[cle];
     }
-  });
-
-  if (langueDrapeau) {
-    langueDrapeau.textContent = langue === "fr" ? "🇫🇷" : "🇬🇧";
   }
-  if (langueNom) {
-    langueNom.textContent = langue === "fr" ? "Français" : "English";
+
+  if (DOM.boutonInfo) {
+    DOM.boutonInfo.setAttribute("aria-label", trad.show_contacts);
+  }
+
+  if (DOM.langueDrapeau) {
+    DOM.langueDrapeau.textContent = langue === "fr" ? "🇫🇷" : "🇬🇧";
+  }
+  if (DOM.langueNom) {
+    DOM.langueNom.textContent = langue === "fr" ? "Français" : "English";
   }
 
   try {
@@ -955,121 +938,230 @@ function appliquerLangue(langue) {
 
   document.documentElement.lang = langue;
 
-  if (projetsGeneres && listeProjets) {
-    listeProjets.innerHTML = PROJETS_DATA.map(genererProjetHTML).join("");
-    const actif = document.querySelector("[data-btn-filtre].actif");
-    if (actif) {
-      filtrerProjets(actif.dataset.categorie || "tous");
-    }
+  if (projetsGeneres) {
+    construireCartesProjets();
   }
+  appliquerFiltresCombines();
 }
-
-if (langueBtn && langueSelect) {
-  langueBtn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    langueSelect.classList.toggle("actif");
-    langueBtn.setAttribute(
-      "aria-expanded",
-      langueSelect.classList.contains("actif") ? "true" : "false",
-    );
-  });
-
-  langueItems.forEach((item) => {
-    item.addEventListener("click", () => {
-      appliquerLangue(item.dataset.langue);
-      langueSelect.classList.remove("actif");
-      langueBtn?.setAttribute("aria-expanded", "false");
-    });
-  });
-
-  document.addEventListener("click", (e) => {
-    if (!langueSelect.contains(e.target)) {
-      langueSelect.classList.remove("actif");
-      langueBtn?.setAttribute("aria-expanded", "false");
-    }
-  });
-}
-
-const liensNavigation = document.querySelectorAll("[data-page-nav]");
-const pages = document.querySelectorAll("[data-page]");
-
-liensNavigation.forEach((lien) => {
-  lien.addEventListener("click", function () {
-    const cible = this.dataset.pageTarget;
-
-    if (cible === "projets") genererProjetsSiBesoin();
-
-    pages.forEach((page) => {
-      const nomPageActuelle = page.dataset.page.toLowerCase().trim();
-      page.classList.toggle("actif", cible === nomPageActuelle);
-    });
-
-    liensNavigation.forEach((nav) => {
-      nav.classList.remove("actif");
-      nav.removeAttribute("aria-current");
-    });
-
-    this.classList.add("actif");
-    this.setAttribute("aria-current", "page");
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-
-    if (window.innerWidth < 1024 && barreLaterale) {
-      barreLaterale.classList.remove("actif");
-    }
-  });
-});
-
-const themeToggle = document.getElementById("theme");
-let themeSombre = true;
 
 function appliquerTheme(sombre) {
-  themeSombre = sombre;
-
   document.body.classList.toggle("theme-clair", !sombre);
-
-  if (themeToggle && themeToggle.checked !== sombre) {
-    themeToggle.checked = sombre;
+  if (DOM.themeToggle && DOM.themeToggle.checked !== sombre) {
+    DOM.themeToggle.checked = sombre;
   }
-
   try {
     localStorage.setItem("theme", sombre ? "sombre" : "clair");
   } catch (_) {}
 }
 
-if (themeToggle) {
-  themeToggle.addEventListener("change", () => {
-    appliquerTheme(themeToggle.checked);
+function naviguerVersPage(cible, majHash) {
+  if (cible === "projects") genererProjetsSiBesoin();
+
+  for (let i = 0; i < DOM.pages.length; i++) {
+    const page = DOM.pages[i];
+    page.classList.toggle("actif", cible === page.dataset.page);
+  }
+
+  for (let i = 0; i < DOM.liensNavigation.length; i++) {
+    const nav = DOM.liensNavigation[i];
+    const estActif = nav.dataset.pageTarget === cible;
+    nav.classList.toggle("actif", estActif);
+    if (estActif) {
+      nav.setAttribute("aria-current", "page");
+    } else {
+      nav.removeAttribute("aria-current");
+    }
+  }
+
+  if (majHash && history.replaceState) {
+    history.replaceState(null, "", cible === "about" ? "#" : "#" + cible);
+  }
+
+  window.scrollTo(0, 0);
+
+  if (window.innerWidth < 1024 && DOM.barreLaterale) {
+    DOM.barreLaterale.classList.remove("actif");
+    if (DOM.boutonInfo) DOM.boutonInfo.setAttribute("aria-expanded", "false");
+  }
+}
+
+if (DOM.boutonInfo && DOM.barreLaterale) {
+  DOM.boutonInfo.addEventListener("click", () => {
+    const ouvert = DOM.barreLaterale.classList.toggle("actif");
+    DOM.boutonInfo.setAttribute("aria-expanded", ouvert ? "true" : "false");
   });
 }
 
+if (DOM.avatar) {
+  DOM.avatar.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const t = TRADUCTIONS[langueActuelle] || TRADUCTIONS.en;
+    afficherLightbox([DOM.avatar.src], t.profile_picture);
+  });
+}
+
+if (DOM.navListe) {
+  DOM.navListe.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-page-nav]");
+    if (!btn) return;
+    naviguerVersPage(btn.dataset.pageTarget, true);
+  });
+}
+
+if (DOM.projetsSection) {
+  DOM.projetsSection.addEventListener("click", (e) => {
+    const lightboxLien = e.target.closest("[data-lightbox-projet]");
+    if (lightboxLien) {
+      e.preventDefault();
+      ouvrirLightboxProjet(lightboxLien.dataset.lightboxProjet);
+      return;
+    }
+
+    const selectBtn = e.target.closest("[data-select]");
+    if (selectBtn) {
+      const ouvert = selectBtn.classList.toggle("actif");
+      selectBtn.setAttribute("aria-expanded", ouvert ? "true" : "false");
+      return;
+    }
+
+    const selectItem = e.target.closest("[data-select-item]");
+    if (selectItem) {
+      genererProjetsSiBesoin();
+      if (DOM.selectFiltre) {
+        DOM.selectFiltre.classList.remove("actif");
+        DOM.selectFiltre.setAttribute("aria-expanded", "false");
+      }
+      selectionnerCategorie(selectItem.dataset.categorie || "tous");
+      return;
+    }
+
+    const btnFiltre = e.target.closest("[data-btn-filtre]");
+    if (btnFiltre) {
+      genererProjetsSiBesoin();
+      selectionnerCategorie(btnFiltre.dataset.categorie || "tous");
+      return;
+    }
+
+    const btnSousFiltre = e.target.closest("[data-btn-sous-filtre]");
+    if (btnSousFiltre) {
+      genererProjetsSiBesoin();
+      basculerSousFiltre(btnSousFiltre.dataset.licence);
+    }
+  });
+}
+
+if (DOM.switchContainer) {
+  DOM.switchContainer.addEventListener("click", (e) => {
+    const opt = e.target.closest("[data-switch]");
+    if (!opt) return;
+    mettreAJourSwitch(opt.dataset.switch);
+  });
+}
+
+if (DOM.langueBtn && DOM.langueSelect) {
+  DOM.langueBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const ouvert = DOM.langueSelect.classList.toggle("actif");
+    DOM.langueBtn.setAttribute("aria-expanded", ouvert ? "true" : "false");
+  });
+
+  DOM.langueSelect.addEventListener("click", (e) => {
+    const item = e.target.closest("[data-langue-item]");
+    if (!item) return;
+    appliquerLangue(item.dataset.langue);
+    DOM.langueSelect.classList.remove("actif");
+    DOM.langueBtn.setAttribute("aria-expanded", "false");
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!DOM.langueSelect.contains(e.target)) {
+      DOM.langueSelect.classList.remove("actif");
+      DOM.langueBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+}
+
+if (DOM.themeToggle) {
+  DOM.themeToggle.addEventListener("change", () => {
+    appliquerTheme(DOM.themeToggle.checked);
+  });
+}
+
+let touchStartX = 0;
+let touchStartY = 0;
+
+if (DOM.lightboxOverlay) {
+  DOM.lightboxOverlay.addEventListener("click", (e) => {
+    if (e.target === DOM.lightboxOverlay || e.target.closest("[data-lightbox-close]")) {
+      fermerLightbox();
+      return;
+    }
+    if (e.target.closest("[data-lightbox-prev]")) {
+      navLightbox(-1);
+      return;
+    }
+    if (e.target.closest("[data-lightbox-next]")) {
+      navLightbox(1);
+    }
+  });
+
+  DOM.lightboxOverlay.addEventListener(
+    "touchstart",
+    (e) => {
+      if (e.touches.length === 0) return;
+      touchStartX = e.touches[0].clientX;
+      touchStartY = e.touches[0].clientY;
+    },
+    { passive: true },
+  );
+
+  DOM.lightboxOverlay.addEventListener(
+    "touchend",
+    (e) => {
+      if (e.changedTouches.length === 0) return;
+      const diffX = touchStartX - e.changedTouches[0].clientX;
+      const diffY = touchStartY - e.changedTouches[0].clientY;
+      if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 50) {
+        navLightbox(diffX > 0 ? 1 : -1);
+      }
+      touchStartX = 0;
+      touchStartY = 0;
+    },
+    { passive: true },
+  );
+}
+
+document.addEventListener("keydown", (e) => {
+  if (!DOM.lightboxOverlay || DOM.lightboxOverlay.hidden) return;
+  if (e.key === "Escape") fermerLightbox();
+  else if (e.key === "ArrowLeft") navLightbox(-1);
+  else if (e.key === "ArrowRight") navLightbox(1);
+});
+
+mettreAJourSwitch("whatsapp");
+
 try {
   const themeSauvegarde = localStorage.getItem("theme");
-  if (themeSauvegarde === "clair") {
-    appliquerTheme(false);
-  } else {
-    appliquerTheme(true);
-  }
+  appliquerTheme(themeSauvegarde !== "clair");
 } catch (_) {
   appliquerTheme(true);
 }
 
 document.documentElement.classList.remove("theme-clair-preload");
 
-const FICHIER_CV = "RANAIVOJAONA Falitiana Johanes.pdf";
-
-function telechargerCV() {
-  const lien = document.createElement("a");
-  lien.href = encodeURI(FICHIER_CV);
-  lien.download = FICHIER_CV;
-  document.body.appendChild(lien);
-  lien.click();
-  document.body.removeChild(lien);
-}
-
 try {
   const langueSauvegarde = localStorage.getItem("langue");
   appliquerLangue(langueSauvegarde === "fr" ? "fr" : "en");
 } catch (_) {
   appliquerLangue("en");
+}
+
+const hashInitial = location.hash.replace("#", "").toLowerCase();
+if (
+  hashInitial === "career" ||
+  hashInitial === "skills" ||
+  hashInitial === "projects" ||
+  hashInitial === "contact"
+) {
+  naviguerVersPage(hashInitial, false);
 }
