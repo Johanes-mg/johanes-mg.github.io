@@ -160,8 +160,8 @@ const PROJETS_DATA = [
     categorie: "MOBILE",
     openSource: true,
     description: {
-      fr: "Quiz sur la culture manga et anime : 100 niveaux à débloquer, 100 questions, top chrono",
-      en: "Quiz about manga and anime culture: 100 levels to unlock, 100 questions, against the clock",
+      fr: "Quiz sur la culture manga et anime : 100 niveaux à débloquer, 100 questions, top chrono.",
+      en: "Quiz about manga and anime culture: 100 levels to unlock, 100 questions, against the clock.",
     },
     technologies: "Kotlin, Android",
     vignette: "iconmangachrono",
@@ -223,7 +223,7 @@ const PROJETS_DATA = [
     categorie: "DESKTOP",
     openSource: true,
     description: {
-      fr: "Éditeur de texte multi-onglets combinant explorateur de fichiers, gestion des encodages, recherche avec double thème et interface multilingue",
+      fr: "Éditeur de texte multi-onglets combinant explorateur de fichiers, gestion des encodages, recherche avec double thème et interface multilingue.",
       en: "Multi-tab text editor combining a file explorer, encoding management, search with dual theme and multilingual interface",
     },
     technologies: "Rust",
@@ -255,8 +255,8 @@ const PROJETS_DATA = [
     categorie: "WEB",
     openSource: true,
     description: {
-      fr: "Sélection exigeante de logiciels libres, gratuits ou payants, choisis pour leur sobriété et leur absence de suivi",
-      en: "Curated selection of free, open-source or paid software, chosen for their lightness and lack of tracking",
+      fr: "Sélection exigeante de logiciels libres, gratuits ou payants, choisis pour leur sobriété et leur absence de suivi.",
+      en: "Curated selection of free, open-source or paid software, chosen for their lightness and lack of tracking.",
     },
     technologies: "HTML5, TailwindCSS, JavaScript",
     vignette: "iconeden",
@@ -335,7 +335,7 @@ const PROJETS_DATA = [
     categorie: "DESKTOP",
     openSource: false,
     description: {
-      fr: "Utilitaire qui nettoie, répare, optimise et diagnostique votre Windows simplement",
+      fr: "Utilitaire qui nettoie, répare, optimise et diagnostique votre Windows simplement.",
       en: "Windows tility that cleans, repairs, optimizes, and diagnoses your PC effortlessly.",
     },
     technologies: "Rust",
@@ -350,7 +350,7 @@ const PROJETS_DATA = [
     categorie: "MOBILE",
     openSource: false,
     description: {
-      fr: "Votre lecteur audio hors ligne, précis et sans distraction",
+      fr: "Votre lecteur audio hors ligne, précis et sans distraction.",
       en: "Your offline audio player, precise and distraction-free.",
     },
     technologies: "Kotlin, Android",
@@ -359,7 +359,25 @@ const PROJETS_DATA = [
     prefixe: "lullasic",
     lien: "https://github.com/Johanes-mg/Lullasic",
   },
+  {
+    id: "Notes",
+    nom: "Notes",
+    categorie: "MOBILE",
+    openSource: true,
+    description: {
+      fr: "Une application Android de prise de notes et de gestion de tâches centrée sur l'essentiel, rapide et hors ligne.",
+      en: "An Android note-taking and task management app focused on the essentials, fast and offline.",
+    },
+    technologies: "Kotlin, Android",
+    vignette: "iconnotes",
+    vignetteEn: "iconnotes-en.jpg",
+    vignetteFr: "icontnotes-fr.jpg",
+    vignetteExt: "jpg",
+    prefixe: "notes",
+    lien: "https://github.com/Johanes-mg/Notes",
+  },
 ];
+
 
 const PROJETS_BY_ID = new Map(PROJETS_DATA.map((p) => [p.id, p]));
 
