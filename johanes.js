@@ -358,7 +358,7 @@ const PROJETS_DATA = [
     vignetteExt: "jpg",
     prefixe: "lullabyapps",
     lien: "https://lullabyapps.vercel.app/",
-  },
+  }
 ];
 
 
