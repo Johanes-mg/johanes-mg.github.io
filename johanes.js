@@ -357,7 +357,7 @@ const PROJETS_DATA = [
     vignette: "iconlullabyapps",
     vignetteExt: "jpg",
     prefixe: "lullabyapps",
-    lien: "https://johanes-mg.github.io/LullabyApps/",
+    lien: "https://lullabyapps.vercel.app/",
   },
 ];
 
