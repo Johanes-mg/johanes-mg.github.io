@@ -365,9 +365,9 @@ const PROJETS_DATA = [
     categorie: "DESKTOP",
     openSource: false,
     description: {
-      fr: "Une suite d'applications desktop natives Windows légères, conçue pour remplacer les bloatwares lourds du système.",
-      en: "A suite of lightweight native Windows desktop apps, built to replace heavy system bloatware.",
-    },
+          fr: "Une suite d'applications desktop natives légères, conçue pour remplacer les bloatwares lourds de Windows.",
+          en: "A suite of lightweight native desktop apps, built to replace heavy Windows bloatware.",
+        },
     technologies: "C++",
     vignette: "iconlullabywin",
     vignetteExt: "jpg",
