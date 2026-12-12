@@ -347,17 +347,32 @@ const PROJETS_DATA = [
   {
     id: "lullabyapps",
     nom: "LullabyApps",
-    categorie: "MOBILE",
+    categorie: "DESKTOP",
     openSource: false,
     description: {
       fr: "Une suite d'applications modernes, intuitives et ultra-légères, pensée pour s'enrichir au fil de vos besoins.",
       en: "A suite of modern, intuitive, and ultra-lightweight apps, designed to grow with your needs.",
     },
-    technologies: "Kotlin, Android",
+    technologies: "C++",
     vignette: "iconlullabyapps",
     vignetteExt: "jpg",
     prefixe: "lullabyapps",
     lien: "https://lullabyapps.vercel.app/",
+  },
+  {
+    id: "lullabywin",
+    nom: "LullabyWin",
+    categorie: "MOBILE",
+    openSource: false,
+    description: {
+      fr: "Une suite d'applications desktop natives Windows légères, conçue pour remplacer les bloatwares lourds du système.",
+      en: "A suite of lightweight native Windows desktop apps, built to replace heavy system bloatware.",
+    },
+    technologies: "Kotlin, Android",
+    vignette: "iconlullabywin",
+    vignetteExt: "jpg",
+    prefixe: "lullabywin",
+    lien: "https://lullabywin.vercel.app/",
   }
 ];
 
