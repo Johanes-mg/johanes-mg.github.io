@@ -347,7 +347,7 @@ const PROJETS_DATA = [
   {
     id: "lullabyapps",
     nom: "LullabyApps",
-    categorie: "DESKTOP",
+    categorie: "MOBILE",
     openSource: false,
     description: {
       fr: "Une suite d'applications modernes, intuitives et ultra-légères, pensée pour s'enrichir au fil de vos besoins.",
@@ -362,7 +362,7 @@ const PROJETS_DATA = [
   {
     id: "lullabywin",
     nom: "LullabyWin",
-    categorie: "MOBILE",
+    categorie: "DESKTOP",
     openSource: false,
     description: {
       fr: "Une suite d'applications desktop natives Windows légères, conçue pour remplacer les bloatwares lourds du système.",
