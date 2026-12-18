@@ -15,9 +15,6 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="canonical" href="https://johanes-mg.github.io/" />
-    <link rel="alternate" hreflang="en" href="https://johanes-mg.github.io/" />
-    <link rel="alternate" hreflang="fr" href="https://johanes-mg.github.io/" />
-    <link rel="alternate" hreflang="x-default" href="https://johanes-mg.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Johanès Falitiana" />
     <meta property="og:title" content="Johanès Falitiana" />
@@ -62,6 +59,12 @@
     <title>Johanès Falitiana</title>
     <link rel="icon" href="./images/favicon.png" type="image/png" />
     <link rel="manifest" href="./site.webmanifest" />
+    <link
+      rel="alternate"
+      type="application/json"
+      href="./images/projet/index.json"
+      title="Catalogue des projets et des images"
+    />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -1364,7 +1367,185 @@
               </div>
             </div>
 
-            <ul class="liste-projets" id="liste-projets"></ul>
+            <ul class="liste-projets" id="liste-projets" aria-live="polite">
+              <!-- PROJETS:DEBUT -->
+              <li class="item-projet actif" data-categorie="WEB" data-opensource="true" data-projet-id="ramp">
+                <a href="https://johanes-mg.github.io/Outils-Ramp/ramp.html">
+                  <h3 class="titre-projet">RAMP</h3>
+                  <p class="categorie-projet">WEB - HTML5, CSS3, JavaScript</p>
+                  <p class="description-projet">Web tool to generate random numbers in Malagasy format, copy UTF-8 characters and a color picker.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="WEB" data-opensource="true" data-projet-id="jojohexpress">
+                <a href="https://github.com/Johanes-mg/JojohExpress">
+                  <h3 class="titre-projet">JojohExpress</h3>
+                  <p class="categorie-projet">WEB - HTML5, CSS3, JavaScript, PHP</p>
+                  <p class="description-projet">Website for booking and managing parcels, adding, editing or deleting drivers and transport vehicles.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="WEB" data-opensource="true" data-projet-id="schoolar">
+                <a href="https://github.com/Johanes-mg/Schoolar">
+                  <h3 class="titre-projet">Schoolar</h3>
+                  <p class="categorie-projet">WEB - React, PHP, Vue.js</p>
+                  <p class="description-projet">Web platform to manage teachers of a school with interactive charts.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="copyboost">
+                <a href="https://github.com/Johanes-mg/CopyBoost">
+                  <h3 class="titre-projet">CopyBoost</h3>
+                  <p class="categorie-projet">DESKTOP - C#, .NET 8.0, Robocopy</p>
+                  <p class="description-projet">Fast file copy utility based on the Robocopy program.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="MOBILE" data-opensource="true" data-projet-id="jbacc">
+                <a href="https://github.com/Johanes-mg/JBacc">
+                  <h3 class="titre-projet">JBacc</h3>
+                  <p class="categorie-projet">MOBILE - Kotlin, Android</p>
+                  <p class="description-projet">Mobile app to help prepare for the baccalaureate with integrated past papers and exercises.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="MOBILE" data-opensource="true" data-projet-id="jnotes">
+                <a href="https://github.com/Johanes-mg/JNotes">
+                  <h3 class="titre-projet">JNotes</h3>
+                  <p class="categorie-projet">MOBILE - Kotlin, Android</p>
+                  <p class="description-projet">Grade calculation app with categories.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="WEB" data-opensource="true" data-projet-id="marv">
+                <a href="https://marvnathanael-4kgx.vercel.app">
+                  <h3 class="titre-projet">Marv</h3>
+                  <p class="categorie-projet">WEB - HTML5, CSS3, JavaScript</p>
+                  <p class="description-projet">Showcase website for a young music producer. Presentation of the artist, his services and his musical universe.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="WEB" data-opensource="true" data-projet-id="julieanna">
+                <a href="https://julieanna.vercel.app/">
+                  <h3 class="titre-projet">Julieanna</h3>
+                  <p class="categorie-projet">WEB - HTML5, CSS3, JavaScript</p>
+                  <p class="description-projet">Showcase website presenting the career, training and skills of a business administration consultant.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="olympia">
+                <a href="https://github.com/Johanes-mg/Olympia">
+                  <h3 class="titre-projet">Olympia</h3>
+                  <p class="categorie-projet">DESKTOP - C#, WPF, .NET 8.0, NAudio</p>
+                  <p class="description-projet">Immersive quiz about Greek mythology: 360 questions, 3 difficulty levels and 4 chapters to conquer.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="WEB" data-opensource="true" data-projet-id="tradevelvet">
+                <a href="https://github.com/Johanes-mg/TradeVelvet">
+                  <h3 class="titre-projet">TradeVelvet</h3>
+                  <p class="categorie-projet">WEB - React, Node.js, Express, MySQL</p>
+                  <p class="description-projet">The marketplace where every account becomes a shop. Post, sell, follow your favorite sellers.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="MOBILE" data-opensource="true" data-projet-id="mangachrono">
+                <a href="https://github.com/Johanes-mg/MangaChrono">
+                  <h3 class="titre-projet">Manga Chrono</h3>
+                  <p class="categorie-projet">MOBILE - Kotlin, Android</p>
+                  <p class="description-projet">Quiz about manga and anime culture: 100 levels to unlock, 100 questions, against the clock.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="WEB" data-opensource="true" data-projet-id="edt">
+                <a href="https://johanes-mg.github.io/EDT">
+                  <h3 class="titre-projet">EDT</h3>
+                  <p class="categorie-projet">WEB - HTML5, CSS3, JavaScript</p>
+                  <p class="description-projet">Visual school timetable editor. Create your week, color each subject.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="pointage_sharp">
+                <a href="https://github.com/Johanes-mg/Pointage_sharp">
+                  <h3 class="titre-projet">Pointage_sharp</h3>
+                  <p class="categorie-projet">DESKTOP - C#, SQLite</p>
+                  <p class="description-projet">Desktop app to manage your staff attendance, without complications.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="pointage_rust">
+                <a href="https://github.com/Johanes-mg/Pointage_rust">
+                  <h3 class="titre-projet">Pointage_rust</h3>
+                  <p class="categorie-projet">DESKTOP - Rust, SQLite</p>
+                  <p class="description-projet">Desktop app to manage your staff attendance, without complications, rewritten in pure Rust.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="lechapes">
+                <a href="https://github.com/Johanes-mg/Lechapes">
+                  <h3 class="titre-projet">Lechapes</h3>
+                  <p class="categorie-projet">DESKTOP - Rust</p>
+                  <p class="description-projet">Multi-tab text editor combining a file explorer, encoding management, search with dual theme and multilingual interface.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="joinus">
+                <a href="https://github.com/Johanes-mg/Joinus">
+                  <h3 class="titre-projet">Joinus</h3>
+                  <p class="categorie-projet">DESKTOP - Rust</p>
+                  <p class="description-projet">Local messaging for shared networks with automatic discovery of connected people and instant message exchange.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="WEB" data-opensource="true" data-projet-id="eden">
+                <a href="https://johanes-mg.github.io/Eden">
+                  <h3 class="titre-projet">Eden</h3>
+                  <p class="categorie-projet">WEB - HTML5, TailwindCSS, JavaScript</p>
+                  <p class="description-projet">Curated selection of free, open-source or paid software, chosen for their lightness and lack of tracking.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="jhoteldesktop">
+                <a href="https://github.com/Johanes-mg/JHotelDesktop">
+                  <h3 class="titre-projet">JHotel Desktop</h3>
+                  <p class="categorie-projet">DESKTOP - Rust</p>
+                  <p class="description-projet">Rust desktop app for hotel management: rooms, guests, bookings and occupancy in a smooth, modern interface.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="MOBILE" data-opensource="true" data-projet-id="sumi">
+                <a href="https://github.com/Johanes-mg/Sumi">
+                  <h3 class="titre-projet">Sumi</h3>
+                  <p class="categorie-projet">MOBILE - Kotlin, Android</p>
+                  <p class="description-projet">Personal calendar management and multi-device sync for Android.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="omniprint">
+                <a href="https://github.com/Johanes-mg/OmniPrint">
+                  <h3 class="titre-projet">OmniPrint</h3>
+                  <p class="categorie-projet">DESKTOP - Rust, SQLite</p>
+                  <p class="description-projet">A local Windows print server, accessible from any browser on your LAN.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="MOBILE" data-opensource="true" data-projet-id="tsiamba">
+                <a href="https://github.com/Johanes-mg/Tsiamba">
+                  <h3 class="titre-projet">Tsiamba</h3>
+                  <p class="categorie-projet">MOBILE - Kotlin, Android</p>
+                  <p class="description-projet">Secure and Encrypted Password Manager App.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="false" data-projet-id="lulladeck">
+                <a href="https://github.com/Johanes-mg/LullaDeck">
+                  <h3 class="titre-projet">LullaDesk</h3>
+                  <p class="categorie-projet">DESKTOP - Rust</p>
+                  <p class="description-projet">Windows utility that cleans, repairs, optimizes and diagnoses your PC effortlessly.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="MOBILE" data-opensource="false" data-projet-id="lullabyapps">
+                <a href="https://lullabyapps.vercel.app/">
+                  <h3 class="titre-projet">LullabyApps</h3>
+                  <p class="categorie-projet">MOBILE - Kotlin, Android</p>
+                  <p class="description-projet">A suite of modern, intuitive, and ultra-lightweight apps, designed to grow with your needs.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="false" data-projet-id="lullabywin">
+                <a href="https://lullabywin.vercel.app/">
+                  <h3 class="titre-projet">LullabyWin</h3>
+                  <p class="categorie-projet">DESKTOP - C++</p>
+                  <p class="description-projet">A suite of lightweight native desktop apps, built to replace heavy Windows bloatware.</p>
+                </a>
+              </li>
+              <!-- PROJETS:FIN -->
+            </ul>
+            <noscript>
+              <p class="message-aucun-projet">
+                La navigation dynamique nécessite JavaScript. La liste des projets
+                reste lisible ci-dessus et le catalogue complet est disponible dans
+                <a href="./images/projet/index.json">index.json</a>.
+              </p>
+            </noscript>
             <p class="message-aucun-projet" id="message-aucun-projet" hidden data-i18n="no_projects_found">
               No projects match the selected filters.
             </p>

@@ -1,6 +1,9 @@
 "use strict";
 
-const PROJETS_DATA = [
+// Secours : utilisé seulement si images/projet/index.json ne peut pas être lu
+// (ex. ouverture directe du site en file:// sur un navigateur strict).
+// La source de vérité des projets est images/projet/index.json.
+const PROJETS_DATA_SECOURS = [
   {
     id: "ramp",
     nom: "RAMP",
@@ -376,8 +379,15 @@ const PROJETS_DATA = [
   }
 ];
 
+let PROJETS_DATA = PROJETS_DATA_SECOURS;
+let PROJETS_BY_ID = new Map(PROJETS_DATA.map((p) => [p.id, p]));
 
-const PROJETS_BY_ID = new Map(PROJETS_DATA.map((p) => [p.id, p]));
+function definirProjets(projets) {
+  if (!Array.isArray(projets) || projets.length === 0) return;
+  PROJETS_DATA = projets;
+  PROJETS_BY_ID = new Map(projets.map((p) => [p.id, p]));
+}
+
 
 const TRADUCTIONS = {
   en: {
@@ -627,23 +637,37 @@ let categorieActive = "tous";
 let licenceActive = null;
 let projetsGeneres = false;
 let indexCharge = null;
-let cartesProjets = [];
+let cartesProjets = DOM.listeProjets
+  ? Array.from(DOM.listeProjets.children)
+  : [];
 let lightboxImages = [];
 let lightboxIndex = 0;
+let focusAvantLightbox = null;
 
 const IMAGES_MAP = new Map();
 
 function chargerIndexImages() {
   if (indexCharge) return indexCharge;
   indexCharge = fetch("./images/projet/index.json")
-    .then((r) => (r.ok ? r.json() : []))
-    .then((liste) => {
+    .then((r) => (r.ok ? r.json() : null))
+    .then((data) => {
       IMAGES_MAP.clear();
-      for (let i = 0; i < liste.length; i++) {
-        const nom = liste[i];
-        const point = nom.lastIndexOf(".");
-        const base = point > 0 ? nom.slice(0, point) : nom;
-        IMAGES_MAP.set(base, nom);
+      if (!data) return;
+
+      // Compatibilité : l'ancien format était un simple tableau de noms
+      // d'images. Le nouveau format est un objet { projets, images }.
+      const liste = Array.isArray(data) ? data : data.images;
+      if (Array.isArray(liste)) {
+        for (let i = 0; i < liste.length; i++) {
+          const nom = liste[i];
+          const point = nom.lastIndexOf(".");
+          const base = point > 0 ? nom.slice(0, point) : nom;
+          IMAGES_MAP.set(base, nom);
+        }
+      }
+
+      if (!Array.isArray(data)) {
+        definirProjets(data.projets);
       }
     })
     .catch(() => {
@@ -686,6 +710,16 @@ function descriptionProjet(projet) {
   return projet.description[langueActuelle] || projet.description.en || "";
 }
 
+function echapperHtml(valeur) {
+  return String(valeur == null ? "" : valeur).replace(/[&<>"']/g, (caractere) => {
+    if (caractere === "&") return "&amp;";
+    if (caractere === "<") return "&lt;";
+    if (caractere === ">") return "&gt;";
+    if (caractere === '"') return "&quot;";
+    return "&#39;";
+  });
+}
+
 function construireCartesProjets() {
   if (!DOM.listeProjets) return;
   const t = TRADUCTIONS[langueActuelle] || TRADUCTIONS.en;
@@ -693,6 +727,13 @@ function construireCartesProjets() {
 
   for (let i = 0; i < PROJETS_DATA.length; i++) {
     const projet = PROJETS_DATA[i];
+    const id = echapperHtml(projet.id);
+    const nom = echapperHtml(projet.nom);
+    const categorie = echapperHtml(projet.categorie);
+    const technologies = echapperHtml(projet.technologies);
+    const lien = echapperHtml(projet.lien);
+    const vignette = echapperHtml(urlVignetteProjet(projet));
+    const description = echapperHtml(descriptionProjet(projet));
     const estOpen = projet.openSource === true;
     const pointClasse = estOpen ? "point-open" : "point-closed";
     const licenceClasse = estOpen ? "badge-licence-open" : "badge-licence-closed";
@@ -700,29 +741,27 @@ function construireCartesProjets() {
 
     html[i] =
       '<li class="item-projet actif" data-categorie="' +
-      projet.categorie +
+      categorie +
       '" data-opensource="' +
       estOpen +
       '" data-projet-id="' +
-      projet.id +
+      id +
       '">' +
-      '<a href="#projet-' +
-      projet.id +
+      '<a href="' +
+      lien +
       '" data-lightbox-projet="' +
-      projet.id +
+      id +
       '" aria-label="' +
-      t.view_project +
-      " " +
-      projet.nom +
+      echapperHtml(t.view_project + " " + projet.nom) +
       '">' +
       '<figure class="image-projet">' +
       '<div class="icone-oeil">' +
       '<img src="./images/search.png" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" />' +
       "</div>" +
       '<img src="' +
-      urlVignetteProjet(projet) +
+      vignette +
       '" alt="' +
-      projet.nom +
+      nom +
       '" loading="lazy" decoding="async" width="640" height="360" />' +
       "</figure>" +
       '<div class="entete-titre-projet">' +
@@ -733,7 +772,7 @@ function construireCartesProjets() {
       licenceTexte +
       '"></span>' +
       "<span>" +
-      projet.nom +
+      nom +
       "</span>" +
       "</h3>" +
       '<span class="badge-licence ' +
@@ -743,17 +782,17 @@ function construireCartesProjets() {
       "</span>" +
       "</div>" +
       '<p class="categorie-projet">' +
-      projet.categorie +
+      categorie +
       " - " +
-      projet.technologies +
+      technologies +
       "</p>" +
       "</a>" +
       '<div class="description-projet"><p>' +
-      descriptionProjet(projet) +
+      description +
       "</p></div>" +
       '<div class="info-projet">' +
       '<a href="' +
-      projet.lien +
+      lien +
       '" target="_blank" rel="noopener noreferrer" class="lien-projet">' +
       t.link_label +
       "</a>" +
@@ -818,7 +857,11 @@ function appliquerFiltresCombines() {
     if (actif) visibles++;
   }
   if (DOM.messageAucunProjet) {
-    DOM.messageAucunProjet.hidden = !(projetsGeneres && visibles === 0);
+    DOM.messageAucunProjet.hidden = !(
+      projetsGeneres &&
+      cartesProjets.length > 0 &&
+      visibles === 0
+    );
   }
   mettreAJourIndicateurFiltre();
 }
@@ -862,6 +905,10 @@ function afficherLightbox(images, titre) {
   DOM.lightboxOverlay.hidden = false;
   DOM.lightboxOverlay.classList.add("actif");
   document.body.style.overflow = "hidden";
+
+  focusAvantLightbox = document.activeElement;
+  const boutonFermer = DOM.lightboxOverlay.querySelector("[data-lightbox-close]");
+  if (boutonFermer) boutonFermer.focus();
 }
 
 function ouvrirLightboxProjet(projectId) {
@@ -899,6 +946,10 @@ function fermerLightbox() {
   if (DOM.lightboxImage) DOM.lightboxImage.src = "";
   lightboxImages = [];
   lightboxIndex = 0;
+  if (focusAvantLightbox && typeof focusAvantLightbox.focus === "function") {
+    focusAvantLightbox.focus();
+  }
+  focusAvantLightbox = null;
 }
 
 function navLightbox(direction) {
@@ -1097,6 +1148,13 @@ if (DOM.projetsSection) {
     }
   });
 }
+
+document.addEventListener("click", (e) => {
+  if (!DOM.selectFiltre || !(e.target instanceof Element)) return;
+  if (e.target.closest(".boite-select-filtre")) return;
+  DOM.selectFiltre.classList.remove("actif");
+  DOM.selectFiltre.setAttribute("aria-expanded", "false");
+});
 
 if (DOM.switchContainer) {
   DOM.switchContainer.addEventListener("click", (e) => {
