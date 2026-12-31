@@ -50,7 +50,7 @@
     {
       "id": "copyboost",
       "nom": "CopyBoost",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": true,
       "description": {
         "fr": "Utilitaire de copie rapide des fichiers basé sur le programme Robocopy.",
@@ -127,7 +127,7 @@
     {
       "id": "olympia",
       "nom": "Olympia",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": true,
       "description": {
         "fr": "Quiz immersif sur la mythologie grecque : 360 questions, 3 niveaux de difficulté et 4 chapitres à conquérir.",
@@ -189,7 +189,7 @@
     {
       "id": "pointage_sharp",
       "nom": "Pointage_sharp",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": true,
       "description": {
         "fr": "Application Desktop pour gérer la présence de votre personnel, sans complication.",
@@ -205,7 +205,7 @@
     {
       "id": "pointage_rust",
       "nom": "Pointage_rust",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": true,
       "description": {
         "fr": "Application Desktop pour gérer la présence de votre personnel, sans complication, refaite en pure Rust.",
@@ -221,7 +221,7 @@
     {
       "id": "lechapes",
       "nom": "Lechapes",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": true,
       "description": {
         "fr": "Éditeur de texte multi-onglets combinant explorateur de fichiers, gestion des encodages, recherche avec double thème et interface multilingue.",
@@ -237,7 +237,7 @@
     {
       "id": "joinus",
       "nom": "Joinus",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": true,
       "description": {
         "fr": "Messagerie locale pour réseaux partagés permettant la découverte automatique des personnes connectées et l'échange de messages instantanés.",
@@ -269,7 +269,7 @@
     {
       "id": "jhoteldesktop",
       "nom": "JHotel Desktop",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": true,
       "description": {
         "fr": "Application desktop de gestion hôtelière : chambres, clients, réservations et occupations dans une interface fluide et moderne.",
@@ -301,7 +301,7 @@
     {
       "id": "omniprint",
       "nom": "OmniPrint",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": true,
       "description": {
         "fr": "Serveur d'impression local pour Windows, depuis n'importe quel navigateur du réseau local.",
@@ -333,7 +333,7 @@
     {
       "id": "lulladeck",
       "nom": "LullaDesk",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": false,
       "description": {
         "fr": "Utilitaire qui nettoie, répare, optimise et diagnostique votre Windows simplement.",
@@ -363,7 +363,7 @@
     {
       "id": "lullabywin",
       "nom": "LullabyWin",
-      "categorie": "DESKTOP",
+      "categorie": "DESKTOP:WINDOWS",
       "openSource": false,
       "description": {
         "fr": "Une suite d'applications desktop natives légères, conçue pour remplacer les bloatwares lourds de Windows.",
@@ -374,6 +374,21 @@
       "vignetteExt": "jpg",
       "prefixe": "lullabywin",
       "lien": "https://lullabywin.vercel.app/"
+    },
+    {
+      "id": "mdviewer",
+      "nom": "MDViewer",
+      "categorie": "DESKTOP:LINUX",
+      "openSource": true,
+      "description": {
+        "fr": "Éditeur Markdown léger avec aperçu rendu en direct pour Linux : vue partagée, thèmes clair et sombre, interface multilingue et export HTML.",
+        "en": "Lightweight Markdown editor with live rendered preview for Linux: split view, light and dark themes, multilingual interface and HTML export."
+      },
+      "technologies": "C++",
+      "vignette": "iconmdviewer",
+      "vignetteExt": "jpg",
+      "prefixe": "mdviewer",
+      "lien": "https://github.com/Johanes-mg/MDViewer"
     }
   ],
   "images": [
@@ -410,6 +425,7 @@
     "iconlulladeck.jpg",
     "iconmangachrono.jpg",
     "iconmarv.jpg",
+    "iconmdviewer.jpg",
     "iconolympia.jpg",
     "iconomniprint.jpg",
     "iconpointagerust-en.jpg",
@@ -490,6 +506,9 @@
     "mangachrono_5.jpg",
     "marv_1.png",
     "marv_2.png",
+    "mdviewer_1.png",
+    "mdviewer_2.png",
+    "mdviewer_3.png",
     "olympia_1.jpg",
     "olympia_2.jpg",
     "olympia_3.jpg",

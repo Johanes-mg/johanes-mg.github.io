@@ -52,7 +52,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "copyboost",
     nom: "CopyBoost",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: true,
     description: {
       fr: "Utilitaire de copie rapide des fichiers basé sur le programme Robocopy.",
@@ -129,7 +129,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "olympia",
     nom: "Olympia",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: true,
     description: {
       fr: "Quiz immersif sur la mythologie grecque : 360 questions, 3 niveaux de difficulté et 4 chapitres à conquérir.",
@@ -191,7 +191,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "pointage_sharp",
     nom: "Pointage_sharp",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: true,
     description: {
       fr: "Application Desktop pour gérer la présence de votre personnel, sans complication.",
@@ -207,7 +207,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "pointage_rust",
     nom: "Pointage_rust",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: true,
     description: {
       fr: "Application Desktop pour gérer la présence de votre personnel, sans complication refaite en pure Rust.",
@@ -223,7 +223,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "lechapes",
     nom: "Lechapes",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: true,
     description: {
       fr: "Éditeur de texte multi-onglets combinant explorateur de fichiers, gestion des encodages, recherche avec double thème et interface multilingue.",
@@ -239,7 +239,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "joinus",
     nom: "Joinus",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: true,
     description: {
       fr: "Messagerie locale pour réseaux partagés permettant la découverte automatique des personnes connectées et l'échange de messages instantanés.",
@@ -271,7 +271,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "jhoteldesktop",
     nom: "JHotel Desktop",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: true,
     description: {
       fr: "Application desktop de gestion hôtelière: chambres, clients, réservations et occupations dans une interface fluide et moderne.",
@@ -303,7 +303,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "omniprint",
     nom: "OmniPrint",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: true,
     description: {
       fr: "Serveur d'impression local pour Windows, depuis n'importe quel navigateur du réseau local.",
@@ -335,7 +335,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "lulladeck",
     nom: "LullaDesk",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: false,
     description: {
       fr: "Utilitaire qui nettoie, répare, optimise et diagnostique votre Windows simplement.",
@@ -365,7 +365,7 @@ const PROJETS_DATA_SECOURS = [
   {
     id: "lullabywin",
     nom: "LullabyWin",
-    categorie: "DESKTOP",
+    categorie: "DESKTOP:WINDOWS",
     openSource: false,
     description: {
           fr: "Une suite d'applications desktop natives légères, conçue pour remplacer les bloatwares lourds de Windows.",
@@ -376,6 +376,21 @@ const PROJETS_DATA_SECOURS = [
     vignetteExt: "jpg",
     prefixe: "lullabywin",
     lien: "https://lullabywin.vercel.app/",
+  },
+  {
+    id: "mdviewer",
+    nom: "MDViewer",
+    categorie: "DESKTOP:LINUX",
+    openSource: true,
+    description: {
+      fr: "Éditeur Markdown léger avec aperçu rendu en direct pour Linux : vue partagée, thèmes clair et sombre, interface multilingue et export HTML.",
+      en: "Lightweight Markdown editor with live rendered preview for Linux: split view, light and dark themes, multilingual interface and HTML export.",
+    },
+    technologies: "C++",
+    vignette: "iconmdviewer",
+    vignetteExt: "jpg",
+    prefixe: "mdviewer",
+    lien: "https://github.com/Johanes-mg/MDViewer",
   }
 ];
 
@@ -470,7 +485,8 @@ const TRADUCTIONS = {
     filter_all: "All",
     filter_web: "Web",
     filter_mobile: "Mobile",
-    filter_desktop: "Desktop",
+    filter_desktop_windows: "Desktop Windows",
+    filter_desktop_linux: "Desktop Linux",
     filter_open: "Open-Source",
     filter_closed: "Closed-Source",
     no_projects_found: "No projects match the selected filters.",
@@ -561,7 +577,8 @@ const TRADUCTIONS = {
     filter_all: "Tous",
     filter_web: "Web",
     filter_mobile: "Mobile",
-    filter_desktop: "Desktop",
+    filter_desktop_windows: "Desktop Windows",
+    filter_desktop_linux: "Desktop Linux",
     filter_open: "Open-Source",
     filter_closed: "Closed-Source",
     no_projects_found: "Aucun projet ne correspond aux filtres sélectionnés.",
@@ -817,7 +834,8 @@ function libelleCategorieActive() {
   const t = TRADUCTIONS[langueActuelle] || TRADUCTIONS.en;
   if (categorieActive === "WEB") return t.filter_web;
   if (categorieActive === "MOBILE") return t.filter_mobile;
-  if (categorieActive === "DESKTOP") return t.filter_desktop;
+  if (categorieActive === "DESKTOP:WINDOWS") return t.filter_desktop_windows;
+  if (categorieActive === "DESKTOP:LINUX") return t.filter_desktop_linux;
   return t.filter_all;
 }
 

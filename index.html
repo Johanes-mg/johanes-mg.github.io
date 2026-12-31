@@ -878,6 +878,22 @@
                   <div class="en-tete-competence">
                     <div class="boite-icone-competence">
                       <img
+                        src="./images/cpp.png"
+                        alt=""
+                        aria-hidden="true"
+                        width="28"
+                        height="28"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <h4 class="nom-competence">C++</h4>
+                  </div>
+                </li>
+                <li class="item-competence carte-contenu">
+                  <div class="en-tete-competence">
+                    <div class="boite-icone-competence">
+                      <img
                         src="./images/qt.png"
                         alt=""
                         aria-hidden="true"
@@ -1266,10 +1282,22 @@
                   role="tab"
                   data-btn-filtre
                   aria-selected="false"
-                  data-categorie="DESKTOP"
+                  data-categorie="DESKTOP:WINDOWS"
                 >
-                  <img src="./images/desktop.png" alt="" aria-hidden="true" width="16" height="16" loading="lazy" decoding="async" />
-                  <span data-i18n="filter_desktop">Desktop</span>
+                  <img src="./images/windows.png" alt="" aria-hidden="true" width="16" height="16" loading="lazy" decoding="async" />
+                  <span data-i18n="filter_desktop_windows">Desktop Windows</span>
+                </button>
+              </li>
+              <li class="item-filtre" role="presentation">
+                <button
+                  type="button"
+                  role="tab"
+                  data-btn-filtre
+                  aria-selected="false"
+                  data-categorie="DESKTOP:LINUX"
+                >
+                  <img src="./images/systememx.png" alt="" aria-hidden="true" width="16" height="16" loading="lazy" decoding="async" />
+                  <span data-i18n="filter_desktop_linux">Desktop Linux</span>
                 </button>
               </li>
               <li class="item-filtre-separateur" aria-hidden="true"></li>
@@ -1338,9 +1366,15 @@
                   </button>
                 </li>
                 <li class="item-select" role="option">
-                  <button type="button" data-select-item data-categorie="DESKTOP">
-                    <img src="./images/desktop.png" alt="" aria-hidden="true" width="16" height="16" loading="lazy" decoding="async" />
-                    <span data-i18n="filter_desktop">Desktop</span>
+                  <button type="button" data-select-item data-categorie="DESKTOP:WINDOWS">
+                    <img src="./images/windows.png" alt="" aria-hidden="true" width="16" height="16" loading="lazy" decoding="async" />
+                    <span data-i18n="filter_desktop_windows">Desktop Windows</span>
+                  </button>
+                </li>
+                <li class="item-select" role="option">
+                  <button type="button" data-select-item data-categorie="DESKTOP:LINUX">
+                    <img src="./images/systememx.png" alt="" aria-hidden="true" width="16" height="16" loading="lazy" decoding="async" />
+                    <span data-i18n="filter_desktop_linux">Desktop Linux</span>
                   </button>
                 </li>
               </ul>
@@ -1390,10 +1424,10 @@
                   <p class="description-projet">Web platform to manage teachers of a school with interactive charts.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="copyboost">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="true" data-projet-id="copyboost">
                 <a href="https://github.com/Johanes-mg/CopyBoost">
                   <h3 class="titre-projet">CopyBoost</h3>
-                  <p class="categorie-projet">DESKTOP - C#, .NET 8.0, Robocopy</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - C#, .NET 8.0, Robocopy</p>
                   <p class="description-projet">Fast file copy utility based on the Robocopy program.</p>
                 </a>
               </li>
@@ -1425,10 +1459,10 @@
                   <p class="description-projet">Showcase website presenting the career, training and skills of a business administration consultant.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="olympia">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="true" data-projet-id="olympia">
                 <a href="https://github.com/Johanes-mg/Olympia">
                   <h3 class="titre-projet">Olympia</h3>
-                  <p class="categorie-projet">DESKTOP - C#, WPF, .NET 8.0, NAudio</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - C#, WPF, .NET 8.0, NAudio</p>
                   <p class="description-projet">Immersive quiz about Greek mythology: 360 questions, 3 difficulty levels and 4 chapters to conquer.</p>
                 </a>
               </li>
@@ -1453,31 +1487,31 @@
                   <p class="description-projet">Visual school timetable editor. Create your week, color each subject.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="pointage_sharp">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="true" data-projet-id="pointage_sharp">
                 <a href="https://github.com/Johanes-mg/Pointage_sharp">
                   <h3 class="titre-projet">Pointage_sharp</h3>
-                  <p class="categorie-projet">DESKTOP - C#, SQLite</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - C#, SQLite</p>
                   <p class="description-projet">Desktop app to manage your staff attendance, without complications.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="pointage_rust">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="true" data-projet-id="pointage_rust">
                 <a href="https://github.com/Johanes-mg/Pointage_rust">
                   <h3 class="titre-projet">Pointage_rust</h3>
-                  <p class="categorie-projet">DESKTOP - Rust, SQLite</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - Rust, SQLite</p>
                   <p class="description-projet">Desktop app to manage your staff attendance, without complications, rewritten in pure Rust.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="lechapes">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="true" data-projet-id="lechapes">
                 <a href="https://github.com/Johanes-mg/Lechapes">
                   <h3 class="titre-projet">Lechapes</h3>
-                  <p class="categorie-projet">DESKTOP - Rust</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - Rust</p>
                   <p class="description-projet">Multi-tab text editor combining a file explorer, encoding management, search with dual theme and multilingual interface.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="joinus">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="true" data-projet-id="joinus">
                 <a href="https://github.com/Johanes-mg/Joinus">
                   <h3 class="titre-projet">Joinus</h3>
-                  <p class="categorie-projet">DESKTOP - Rust</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - Rust</p>
                   <p class="description-projet">Local messaging for shared networks with automatic discovery of connected people and instant message exchange.</p>
                 </a>
               </li>
@@ -1488,10 +1522,10 @@
                   <p class="description-projet">Curated selection of free, open-source or paid software, chosen for their lightness and lack of tracking.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="jhoteldesktop">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="true" data-projet-id="jhoteldesktop">
                 <a href="https://github.com/Johanes-mg/JHotelDesktop">
                   <h3 class="titre-projet">JHotel Desktop</h3>
-                  <p class="categorie-projet">DESKTOP - Rust</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - Rust</p>
                   <p class="description-projet">Rust desktop app for hotel management: rooms, guests, bookings and occupancy in a smooth, modern interface.</p>
                 </a>
               </li>
@@ -1502,10 +1536,10 @@
                   <p class="description-projet">Personal calendar management and multi-device sync for Android.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="true" data-projet-id="omniprint">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="true" data-projet-id="omniprint">
                 <a href="https://github.com/Johanes-mg/OmniPrint">
                   <h3 class="titre-projet">OmniPrint</h3>
-                  <p class="categorie-projet">DESKTOP - Rust, SQLite</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - Rust, SQLite</p>
                   <p class="description-projet">A local Windows print server, accessible from any browser on your LAN.</p>
                 </a>
               </li>
@@ -1516,10 +1550,10 @@
                   <p class="description-projet">Secure and Encrypted Password Manager App.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="false" data-projet-id="lulladeck">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="false" data-projet-id="lulladeck">
                 <a href="https://github.com/Johanes-mg/LullaDeck">
                   <h3 class="titre-projet">LullaDesk</h3>
-                  <p class="categorie-projet">DESKTOP - Rust</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - Rust</p>
                   <p class="description-projet">Windows utility that cleans, repairs, optimizes and diagnoses your PC effortlessly.</p>
                 </a>
               </li>
@@ -1530,11 +1564,18 @@
                   <p class="description-projet">A suite of modern, intuitive, and ultra-lightweight apps, designed to grow with your needs.</p>
                 </a>
               </li>
-              <li class="item-projet actif" data-categorie="DESKTOP" data-opensource="false" data-projet-id="lullabywin">
+              <li class="item-projet actif" data-categorie="DESKTOP:WINDOWS" data-opensource="false" data-projet-id="lullabywin">
                 <a href="https://lullabywin.vercel.app/">
                   <h3 class="titre-projet">LullabyWin</h3>
-                  <p class="categorie-projet">DESKTOP - C++</p>
+                  <p class="categorie-projet">DESKTOP:WINDOWS - C++</p>
                   <p class="description-projet">A suite of lightweight native desktop apps, built to replace heavy Windows bloatware.</p>
+                </a>
+              </li>
+              <li class="item-projet actif" data-categorie="DESKTOP:LINUX" data-opensource="true" data-projet-id="mdviewer">
+                <a href="https://github.com/Johanes-mg/MDViewer">
+                  <h3 class="titre-projet">MDViewer</h3>
+                  <p class="categorie-projet">DESKTOP:LINUX - C++</p>
+                  <p class="description-projet">Lightweight Markdown editor with live rendered preview for Linux: split view, light and dark themes, multilingual interface and HTML export.</p>
                 </a>
               </li>
               <!-- PROJETS:FIN -->
